@@ -1,0 +1,28 @@
+# Core data stack
+pandas
+numpy
+
+# HTTP / web scraping
+requests
+
+# Market data sources
+yfinance          # Yahoo Finance — benchmark price history (OEF, SPY)
+
+# Config & environment
+pyyaml            # reads config.yaml
+python-dotenv     # loads .env for secrets (SA_COOKIES_FILE)
+
+# ---------------------------------------------------------------------------
+# stockanalysis.com cookie note
+# ---------------------------------------------------------------------------
+# dividend_fetcher.py scrapes stockanalysis.com for dividend history.
+# Without authentication the site exposes only the last 5 years of data.
+# To get the full history you need:
+#   1. A stockanalysis.com Premium subscription (https://stockanalysis.com/pro/)
+#   2. Export your browser session cookies to a JSON file:
+#      DevTools → Application → Cookies → right-click → "Save as JSON"
+#      (the EditThisCookie or Cookie-Editor browser extension makes this easy)
+#   3. Set the path in FinDataPipeline/.env:
+#         SA_COOKIES_FILE=/absolute/path/to/sa_cookies.json
+#      Keep this file OUTSIDE the repo — it contains your session credentials.
+# ---------------------------------------------------------------------------

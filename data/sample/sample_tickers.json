@@ -1,0 +1,9 @@
+{
+  "asof": "2024-12-31",
+  "benchmark": "SPY",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "GOOG"
+  ]
+}

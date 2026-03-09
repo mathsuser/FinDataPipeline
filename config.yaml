@@ -1,0 +1,8 @@
+# FinDataPipeline configuration
+# Default run parameters — override at runtime with CLI arguments
+
+universe: "OEF"           # iShares ETF ticker used as the asset universe (also the universe ETF benchmark)
+benchmark: "SPY"          # Market benchmark ticker (S&P 500)
+instrument_scope: "Equity" # Asset type filter for iShares holdings (e.g. "Equity", "Fixed Income")
+frequency: "monthly"      # Return frequency: "monthly" or "daily"
+use_sample: false         # Set to true to run on sample data only

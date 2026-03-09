@@ -1,0 +1,27 @@
+# Secrets
+.env
+
+# Fetched / generated data — never commit raw or processed data files
+data/raw/
+data/processed/
+data/sample/returns_data/
+data/sample/dividend_data/
+
+# Keep sample price CSVs and sample_tickers.json (small reproducible test fixtures)
+!data/sample/*.csv
+!data/sample/*.json
+
+# Python artefacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# copilot instructions
+.github/
